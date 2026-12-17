@@ -22,7 +22,7 @@
   },
   "homepage": "https://github.com/renancesarr/azion-whatsapp-middleware#readme",
   "dependencies": {
-    "linkedom": "^0.18.12",
+    "linkedom": "^0.18.15",
     "parse5": "^7.3.0"
   }
 }
